@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yu Zhao</title>
+<meta name="description" content="Yu Zhao, postdoctoral scholar in Earth System Science at UC Irvine, studying how large-scale circulation and background climate states shape extremes: tropical cyclone–heat compound events and long-lasting marine heatwaves.">
+<link rel="canonical" href="https://yuzhao1998.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://yuzhao1998.github.io/">
+<meta property="og:title" content="Yu Zhao, Climate Scientist">
+<meta property="og:description" content="Tropical cyclone–heat compound events, long-lasting marine heatwaves, and the large-scale circulation behind them.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='%23C0502E'/%3E%3Ctext x='16' y='21' font-size='14' text-anchor='middle' fill='white' font-family='Georgia'%3EYZ%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<style>
+:root{
+  --bg:#F5F2ED; --surface:#FBF9F6; --ink:#1B2433; --muted:#5A6472; --rule:#D9D2C7;
+  --link:#1F5F8B; --heat:#C0502E; --amber:#C98A2B; --ocean:#2F7FB5;
+  --serif:"Newsreader",Georgia,serif; --sans:"IBM Plex Sans",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#11161F; --surface:#18202C; --ink:#E6E9EE; --muted:#9CA6B4; --rule:#2A3443;
+        --link:#8EC3EA; --heat:#E3774F; --amber:#E2AE55; --ocean:#5FA8DC; color-scheme:dark}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 1.125rem/1.7 var(--serif);
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:.18em}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+.wrap{max-width:62rem;margin:0 auto;padding:0 max(16px,env(safe-area-inset-left,0px))}
+@media (min-width:640px){.wrap{padding:0 2rem}}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);
+  display:flex;justify-content:space-between;align-items:baseline;gap:1rem;padding:1.1rem 0;
+  font:500 .875rem/1 var(--sans);flex-wrap:wrap}
+nav .home{color:var(--ink);text-decoration:none;font-weight:600;white-space:nowrap}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:1.25rem;flex-wrap:wrap}
+nav ul a{color:var(--muted);text-decoration:none}
+nav ul a:hover{color:var(--ink)}
+nav ul a.on{color:var(--ink);text-decoration:underline;text-decoration-color:var(--heat);text-decoration-thickness:2px;text-underline-offset:.45em}
+@media (max-width:640px){
+  nav{flex-wrap:nowrap;align-items:center;padding:.8rem 0}
+  nav ul{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:.35rem 1rem .35rem 0;
+    -webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+  nav ul::-webkit-scrollbar{display:none}
+  nav ul li{flex:0 0 auto}
+}
+.progress{position:fixed;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--ocean),var(--heat));
+  transform-origin:0 50%;transform:scaleX(0);z-index:6;pointer-events:none}
+
+/* reveal on scroll */
+html.js .rv{opacity:0;transform:translateY(20px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+html.js .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none;transition:none}.progress{display:none}}
+
+/* hero */
+.hero{display:grid;grid-template-columns:1fr;gap:2rem;padding:3rem 0 4rem;align-items:center}
+@media (min-width:760px){.hero{grid-template-columns:1fr 20rem;gap:4rem;padding:5rem 0 6rem}}
+.hero h1{font-weight:300;font-size:clamp(3rem,9vw,5.5rem);line-height:.95;letter-spacing:-.025em;margin:0 0 .35em}
+.hero h1 small{display:block;font-size:.3em;letter-spacing:0;color:var(--muted);margin-top:.7em;font-style:italic;font-weight:400}
+.lede{font-size:clamp(1.25rem,2.4vw,1.5rem);line-height:1.45;max-width:32ch;margin:0 0 1.5rem}
+.meta{font:400 .9375rem/1.6 var(--sans);color:var(--muted);margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.4rem}
+.btn{display:inline-block;padding:.45rem 1rem;border-radius:999px;background:var(--ink);color:var(--bg);text-decoration:none;font:600 .875rem/1.2 var(--sans)}
+.btn:hover{background:var(--link);color:var(--bg)}
+.btn.ghost{background:none;color:var(--ink);border:1px solid var(--rule)}
+.btn.ghost:hover{border-color:var(--muted);color:var(--ink)}
+.hero .intro>*{animation:lift .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .intro>:nth-child(2){animation-delay:.12s}
+.hero .intro>:nth-child(3){animation-delay:.24s}
+.hero .intro>:nth-child(4){animation-delay:.36s}
+@keyframes lift{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.hero .intro>*{animation:none}}
+.scene{display:block;width:100%;max-width:20rem;aspect-ratio:1/1;justify-self:center}
+@media (min-width:760px){.scene{justify-self:end}}
+
+/* sections: label column + body */
+section{border-top:1px solid var(--rule);padding:3.5rem 0;scroll-margin-top:3.5rem}
+@media (min-width:760px){section{display:grid;grid-template-columns:11rem 1fr;gap:2rem;padding:4.5rem 0}}
+section>h2{font:600 .9375rem/1.4 var(--sans);margin:0 0 1.5rem}
+.body{max-width:40rem;min-width:0}
+.body p{margin:0 0 1.1em}
+.about{display:grid;gap:1.75rem}
+@media (min-width:600px){.about{grid-template-columns:11rem 1fr;align-items:start}}
+.photo{display:block;width:100%;max-width:11rem;aspect-ratio:1/1;object-fit:cover;border-radius:3px}
+.photo.ph{display:grid;place-items:center;background:linear-gradient(135deg,var(--ocean),var(--heat));color:#fff;font:300 2.6rem/1 var(--serif)}
+
+/* research themes */
+.theme{margin:0 0 2.25rem}
+.theme:last-of-type{margin-bottom:0}
+.theme h3{font:400 1.375rem/1.3 var(--serif);margin:0 0 .4rem}
+.theme p{margin:0}
+.paper{font:400 .875rem/1.6 var(--sans);color:var(--muted);margin:.5rem 0 0!important}
+.paper a{font-weight:500}
+.methods{font:400 .9375rem/1.6 var(--sans);color:var(--muted);margin-top:2.5rem!important}
+
+/* year rail lists */
+.rail{list-style:none;margin:0;padding:0}
+.rail li{display:grid;grid-template-columns:5rem 1fr;gap:1rem;padding:.9rem 0;border-bottom:1px solid var(--rule)}
+.rail li:first-child{padding-top:0}
+.rail li:last-child{border-bottom:0}
+.yr{font:500 .875rem/1.9 var(--sans);color:var(--muted);font-variant-numeric:tabular-nums}
+.pub{font-size:1rem;line-height:1.6;margin:0}
+.pub .t{display:block;font-size:1.125rem;font-weight:400;line-height:1.45;margin-bottom:.2rem}
+.pub .a{color:var(--muted)}
+.pub .a b{color:var(--ink);font-weight:600}
+.pub .j{font-style:italic}
+.status{font:500 .8125rem/1 var(--sans);color:var(--heat);white-space:nowrap}
+.sub{font:600 .875rem/1.4 var(--sans);color:var(--muted);margin:2.5rem 0 .75rem}
+.sub:first-child{margin-top:0}
+html.js #talks .rail li.more{display:none}
+html.js #talks.all .rail li.more{display:grid}
+.more-btn{margin-top:1rem;font:500 .875rem/1 var(--sans);color:var(--link);background:none;border:1px solid var(--rule);border-radius:999px;padding:.55rem 1rem;cursor:pointer}
+.more-btn:hover{border-color:var(--muted)}
+
+/* contact */
+.links{list-style:none;padding:0;margin:0;font:400 1rem/2 var(--sans)}
+.links span{display:inline-block;min-width:5.5rem;color:var(--muted)}
+footer{border-top:1px solid var(--rule);padding:2rem 0 3rem;font:400 .8125rem/1.6 var(--sans);color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="progress" aria-hidden="true"></div>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="home" href="#top">Yu Zhao</a>
+    <ul>
+      <li><a href="#news">News</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#talks">Talks</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="cv.pdf">CV</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="intro">
+      <h1>Yu Zhao<small>Climate scientist</small></h1>
+      <p class="lede">I study how large-scale circulation and background climate states shape extremes, from tropical cyclones meeting extreme heat to marine heatwaves that last for years.</p>
+      <p class="meta">Postdoctoral Scholar, Department of Earth System Science, University of California, Irvine</p>
+      <div class="cta"><a class="btn" href="mailto:yzhao57@uci.edu">Email me</a><a class="btn ghost" href="cv.pdf">CV (PDF)</a></div>
+    </div>
+    <canvas class="scene" id="scene" width="640" height="640" role="img" aria-label="Animation of a tropical cyclone seen from above, with warm colors near the core and cool ocean colors at the edges."></canvas>
+  </header>
+
+  <section id="about" aria-labelledby="h-about">
+    <h2 id="h-about">About</h2>
+    <div class="about">
+      <!-- Uses photo.jpg if it's in the repo, otherwise the photo from the Baldwin lab site -->
+      <img class="photo" src="photo.jpg" alt="Yu Zhao" width="270" height="270"
+           onerror="if(!this.dataset.f){this.dataset.f=1;this.src='https://www.janebaldw.in/author/yu-zhao/avatar.png_hu3d99c3760716884b6d64ac60e349f3ec_369600_270x270_fill_q75_lanczos_center.jpg'}else{this.replaceWith(Object.assign(document.createElement('div'),{className:'photo ph',textContent:'YZ'}))}">
+      <div class="body">
+        <p>I am a postdoctoral scholar in Earth System Science at the University of California, Irvine, working with Prof. Jane W. Baldwin. I received my Ph.D. from UC Irvine in 2025, advised by Prof. Jin-Yi Yu, and my B.S. in Atmospheric and Oceanic Sciences from Peking University.</p>
+        <p>Across my work I look at two-way interactions between anomalous background climate states and extremes: how those states precondition and amplify extreme events, and how the events feed back on the broader climate system. My Ph.D. linked the persistence of multi-year North Pacific marine heatwaves to circumglobal Rossby wave patterns and trans-basin ocean–atmosphere feedbacks. As a postdoc, I study tropical cyclone–extreme heat compound events using the GFDL SPEAR large ensemble and observational data.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="h-news">
+    <h2 id="h-news">News</h2>
+    <div class="body">
+      <ol class="rail">
+        <li><span class="yr">Dec 2026</span>
+          <p class="pub"><span class="t">Giving two oral talks at AGU26 in San Francisco on <a href="#tc-heat">tropical cyclone–extreme heat compound events</a>, one on observed landfall cooling and heat stress resurgence and one on TC–heat coupling in the SPEAR large ensemble.</span></p></li>
+        <li><span class="yr">2026</span>
+          <p class="pub"><span class="t"><a href="https://doi.org/10.1126/sciadv.adz4647">Published in <i>Science Advances</i></a>, showing that trans-basin linkages prolong Northwestern Pacific marine heatwaves through a circumglobal wave pattern. Highlighted by the Science Advances press office.</span></p></li>
+        <li><span class="yr">2026</span>
+          <p class="pub"><span class="t">Submitted our TC–heat compound event study to <i>Science Advances</i>. <a href="https://doi.org/10.22541/essoar.15004387/v3">Preprint available</a>.</span></p></li>
+        <li><span class="yr">Mar 2026</span>
+          <p class="pub"><span class="t">Presented a poster on landfalling tropical cyclones and extreme heat at the 37th AMS Conference on Hurricanes and Tropical Meteorology in San Diego.</span></p></li>
+        <li><span class="yr">Jan 2026</span>
+          <p class="pub"><span class="t">Gave an oral talk on Northwestern Pacific marine heatwaves at the 106th AMS Annual Meeting in Houston.</span></p></li>
+        <li><span class="yr">Dec 2025</span>
+          <p class="pub"><span class="t">Gave an oral talk on Northwestern Pacific marine heatwaves at the AGU Fall Meeting in New Orleans.</span></p></li>
+        <li><span class="yr">2025</span>
+          <p class="pub"><span class="t">Completed my Ph.D. at UC Irvine and started as a postdoc with Prof. Jane W. Baldwin.</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="research" aria-labelledby="h-research">
+    <h2 id="h-research">Research</h2>
+    <div class="body">
+      <div class="theme rv" id="tc-heat">
+        <h3>Tropical cyclone–extreme heat compound events</h3>
+        <p>Tropical cyclones and extreme heat are usually studied as separate hazards, but they often occur close together in time and space. I examine how pre-existing oceanic and atmospheric heat shapes landfall cooling, and how humid heat stress rebounds quickly after a storm passes, establishing TC–heat compound events as a distinct and growing hazard.</p>
+        <p class="paper"><a href="https://doi.org/10.22541/essoar.15004387/v3">Zhao et al., submitted to Science Advances</a> · SPEAR large ensemble study in preparation</p>
+      </div>
+      <div class="theme rv" id="mhw">
+        <h3>Multi-year marine heatwaves</h3>
+        <p>Some North Pacific marine heatwaves persist for years. I trace that persistence to circumglobal Rossby wave patterns and trans-basin ocean–atmosphere feedbacks, using atmospheric general circulation model and linear baroclinic model experiments to identify the dynamical pathways that set marine heatwave predictability on interannual-to-decadal timescales.</p>
+        <p class="paper"><a href="https://doi.org/10.1126/sciadv.adz4647">Zhao &amp; Yu, Science Advances, 2026</a> · <a href="https://doi.org/10.1038/s41612-025-01187-6">Zhao et al., npj Clim. Atmos. Sci., 2025</a> · <a href="https://doi.org/10.1175/JCLI-D-23-0156.1">Zhao &amp; Yu, J. Climate, 2023</a></p>
+      </div>
+      <div class="theme rv" id="circulation">
+        <h3>Large-scale circulation and persistent extremes</h3>
+        <p>Atmospheric blocking, stationary wave trains and teleconnections can hold extremes in place well beyond their usual lifetime. I am interested in how these circulation patterns modulate extreme events and make some unusually long-lasting, from marine heatwaves to persistent heat and anomalous seasonal precipitation.</p>
+        <p class="paper">Zhao et al., 2023–24 El Niño precipitation over North America, in revision at J. Climate</p>
+      </div>
+      <p class="methods">Tools include the GFDL SPEAR large ensemble, FLOR and AM2.5, atmospheric GCM and linear baroclinic model experiments, and ERA5 and WFDE5 reanalysis.</p>
+    </div>
+  </section>
+
+  <section id="publications" aria-labelledby="h-pubs">
+    <h2 id="h-pubs">Publications</h2>
+    <div class="body">
+      <h3 class="sub">Peer reviewed</h3>
+      <ol class="rail">
+        <li><span class="yr">2026</span>
+          <p class="pub"><a class="t" href="https://doi.org/10.1126/sciadv.adz4647">Trans-basin linkages prolong Northwestern Pacific marine heatwaves through a circumglobal wave pattern</a>
+          <span class="a"><b>Zhao, Y.</b> &amp; Yu, J.-Y.</span> <span class="j">Science Advances</span>, 12, eadz4647. <span class="status">Press highlight</span></p></li>
+        <li><span class="yr">2025</span>
+          <p class="pub"><a class="t" href="https://doi.org/10.1038/s41612-025-01187-6">Trans-basin interaction sustains multi-year marine heatwaves in the Gulf of Alaska</a>
+          <span class="a"><b>Zhao, Y.</b>, Yu, J.-Y., Hsu, H.-H., Lin, I.-I., Yang, S., Wang, C., Shi, J., Du, Y., Wang, X., Lian, T., &amp; Yeh, S.-W.</span> <span class="j">npj Climate and Atmospheric Science</span>, 8, 298.</p></li>
+        <li><span class="yr">2023</span>
+          <p class="pub"><a class="t" href="https://doi.org/10.1175/JCLI-D-23-0156.1">Two marine heatwave variants under a basinwide MHW conditioning mode in the North Pacific and their Atlantic associations</a>
+          <span class="a"><b>Zhao, Y.</b> &amp; Yu, J.-Y.</span> <span class="j">Journal of Climate</span>, 36(24), 8657–8674.</p></li>
+      </ol>
+
+      <h3 class="sub">Submitted and in revision</h3>
+      <ol class="rail">
+        <li><span class="yr">2026</span>
+          <p class="pub"><span class="t">Tropical cyclone–extreme heat compound events exhibit amplified landfall cooling and rapid heat stress resurgence</span>
+          <span class="a"><b>Zhao, Y.</b>, Frucht, S., Raymond, C., &amp; Baldwin, J. W.</span> <span class="j">Science Advances</span>. <span class="status">Submitted</span> · <a href="https://doi.org/10.22541/essoar.15004387/v3">preprint</a></p></li>
+        <li><span class="yr">2026</span>
+          <p class="pub"><span class="t">Marine heatwave and Pacific Meridional Mode contributions to the anomalous 2023–24 El Niño precipitation pattern over North America</span>
+          <span class="a"><b>Zhao, Y.</b>, Lin, Y.-F., Jiang, W., Ding, R., &amp; Yu, J.-Y.</span> <span class="j">Journal of Climate</span>. <span class="status">In revision</span></p></li>
+      </ol>
+
+      <h3 class="sub">In preparation</h3>
+      <ol class="rail">
+        <li><span class="yr">2026</span>
+          <p class="pub"><span class="t">Nonlinear atmosphere–ocean coupling drives semi-annual marine heatwave seasonality in the Northeastern Pacific</span>
+          <span class="a"><b>Zhao, Y.</b>, Li, J., Jiang, W., Baldwin, J. W., &amp; Yu, J.-Y.</span> <span class="status">To be submitted</span></p></li>
+        <li><span class="yr">2026</span>
+          <p class="pub"><span class="t">Physical coupling of tropical cyclones and extreme heat in the SPEAR large ensemble</span>
+          <span class="a"><b>Zhao, Y.</b>, Baldwin, J. W., Frucht, S., Matthews, T., Camargo, S. J., Lee, C.-Y., &amp; Murakami, H.</span> <span class="status">In preparation</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="talks" aria-labelledby="h-talks">
+    <h2 id="h-talks">Talks</h2>
+    <div class="body">
+      <ol class="rail">
+        <li><span class="yr">Dec 2026</span>
+          <p class="pub"><span class="t">Physical coupling of tropical cyclones and extreme heat in the SPEAR large ensemble</span>
+          <span class="a">AGU Fall Meeting, San Francisco</span> · <span class="status">Oral</span></p></li>
+        <li><span class="yr">Dec 2026</span>
+          <p class="pub"><span class="t">Tropical cyclone–extreme heat compound events drive amplified landfall cooling and rapid heat stress resurgence</span>
+          <span class="a">AGU Fall Meeting, San Francisco</span> · <span class="status">Oral</span></p></li>
+        <li><span class="yr">Mar 2026</span>
+          <p class="pub"><span class="t">Landfalling tropical cyclones and extreme heat: physical interactions and compound hazards</span>
+          <span class="a">37th AMS Conference on Hurricanes and Tropical Meteorology, San Diego</span> · <span class="status">Poster</span></p></li>
+        <li><span class="yr">Jan 2026</span>
+          <p class="pub"><span class="t">Trans-basin linkages prolong Northwestern Pacific marine heatwaves through a circumglobal wave pattern</span>
+          <span class="a">106th AMS Annual Meeting, Houston</span> · <span class="status">Oral</span></p></li>
+        <li><span class="yr">Dec 2025</span>
+          <p class="pub"><span class="t">Trans-basin linkages prolong Northwestern Pacific marine heatwaves through a circumglobal wave pattern</span>
+          <span class="a">AGU Fall Meeting, New Orleans</span> · <span class="status">Oral</span></p></li>
+        <li class="more"><span class="yr">Dec 2025</span>
+          <p class="pub"><span class="t">The semi-annual seasonality of Northeastern Pacific marine heatwaves in observations and the CESM1 pre-industrial simulation</span>
+          <span class="a">Li, J., <b>Zhao, Y.</b>, &amp; Yu, J.-Y. AGU Fall Meeting, New Orleans</span> · <span class="status">Poster</span></p></li>
+        <li class="more"><span class="yr">Dec 2024</span>
+          <p class="pub"><span class="t">Trans-basin interaction sustains multi-year marine heatwaves in the Gulf of Alaska</span>
+          <span class="a">AGU Fall Meeting, Washington, D.C.</span> · <span class="status">Poster</span></p></li>
+        <li class="more"><span class="yr">Dec 2024</span>
+          <p class="pub"><span class="t">Northern Pacific marine heatwave and Pacific Meridional Mode drive the unique U.S. precipitation in the 2023–24 El Niño winter</span>
+          <span class="a">AGU Fall Meeting, Washington, D.C.</span> · <span class="status">Poster</span></p></li>
+        <li class="more"><span class="yr">Dec 2023</span>
+          <p class="pub"><span class="t">Two marine heat wave variants under a basin-wide MHW conditioning mode in the North Pacific and their Atlantic associations</span>
+          <span class="a">AGU Fall Meeting, San Francisco</span> · <span class="status">Poster</span></p></li>
+      </ol>
+      <button type="button" class="more-btn" id="talks-more" hidden>Show all talks</button>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="h-exp">
+    <h2 id="h-exp">Experience</h2>
+    <div class="body">
+      <h3 class="sub">Positions and education</h3>
+      <ol class="rail">
+        <li><span class="yr">2025–</span><p class="pub"><span class="t">Postdoctoral Scholar, Earth System Science, UC Irvine</span><span class="a">Advisor: Prof. Jane W. Baldwin</span></p></li>
+        <li><span class="yr">2020–25</span><p class="pub"><span class="t">Ph.D., Earth System Science, UC Irvine</span><span class="a">Advisor: Prof. Jin-Yi Yu</span></p></li>
+        <li><span class="yr">2016–20</span><p class="pub"><span class="t">B.S., Atmospheric and Oceanic Sciences, Peking University</span></p></li>
+      </ol>
+      <h3 class="sub">Honors</h3>
+      <ol class="rail">
+        <li><span class="yr">2024</span><p class="pub"><span class="t">California Space Grant Consortium (CalSpace) Fellowship</span></p></li>
+        <li><span class="yr">2019</span><p class="pub"><span class="t">Merit-Based Summer Research Grant for Undergraduates</span></p></li>
+      </ol>
+      <h3 class="sub">Teaching and service</h3>
+      <ol class="rail">
+        <li><span class="yr">2025–</span><p class="pub"><span class="t">Journal reviewer</span><span class="a"><i>Journal of Climate</i>, <i>JGR: Oceans</i>, <i>Earth's Future</i>, <i>npj Climate and Atmospheric Science</i>, <i>npj Natural Hazards</i>, <i>Advances in Atmospheric Sciences</i></span></p></li>
+        <li><span class="yr">2024–25</span><p class="pub"><span class="t">Mentor, Orange County Science and Engineering Fair</span></p></li>
+        <li><span class="yr">2022–24</span><p class="pub"><span class="t">Teaching Assistant, UC Irvine</span></p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="h-contact">
+    <h2 id="h-contact">Contact</h2>
+    <div class="body">
+      <ul class="links">
+        <li><span>Email</span><a href="mailto:yzhao57@uci.edu">yzhao57@uci.edu</a></li>
+        <li><span>ORCID</span><a href="https://orcid.org/0009-0004-3500-6063">0009-0004-3500-6063</a></li>
+        <li><span>GitHub</span><a href="https://github.com/YuZhao1998">YuZhao1998</a></li>
+        <li><span>CV</span><a href="cv.pdf">PDF</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>Department of Earth System Science, University of California, Irvine</footer>
+</div>
+
+<script>
+(() => {
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // scroll progress bar
+  const bar = document.querySelector('.progress');
+  const onScroll = () => {
+    const h = document.documentElement;
+    bar.style.transform = `scaleX(${h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)})`;
+  };
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  // reveal on scroll
+  document.querySelectorAll('section .rail li, section > h2').forEach(el => el.classList.add('rv'));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+  }), {rootMargin: '0px 0px -8% 0px'});
+  document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+  // active nav link
+  const links = [...document.querySelectorAll('nav ul a[href^="#"]')];
+  const so = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin: '-45% 0px -50% 0px'});
+  document.querySelectorAll('section[id]').forEach(s => so.observe(s));
+
+  // show all talks
+  const tb = document.getElementById('talks-more');
+  tb.hidden = false;
+  tb.onclick = () => {
+    const sec = document.getElementById('talks');
+    sec.classList.toggle('all');
+    const all = sec.classList.contains('all');
+    tb.textContent = all ? 'Show fewer' : 'Show all talks';
+    if (all) sec.querySelectorAll('li.more').forEach(li => li.classList.add('in'));
+  };
+
+  // hero: cyclone seen from above, warm core, cool ocean edge
+  const cv = document.getElementById('scene'), ctx = cv.getContext('2d');
+  const W = cv.width, C = W / 2, R = W * 0.47, EYE = W * 0.035;
+  const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const lerp = (a, b, t) => a + (b - a) * t;
+  const warm = [192, 80, 46], amber = [201, 138, 43], cool = [47, 127, 181];
+  const colorAt = f => { // f: 0 core .. 1 edge
+    const [a, b, t] = f < .45 ? [warm, amber, f / .45] : [amber, cool, (f - .45) / .55];
+    return `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], t))).join(',')})`;
+  };
+  // particles ride along rigidly rotating log-spiral rainbands while drifting inward
+  const N = 1400, ARMS = 3, K = 1.25, P = [];
+  let t = 0;
+  const spawn = (p, anywhere) => {
+    p.r = anywhere ? EYE * 1.6 + Math.random() * (R - EYE * 1.6) : R * (0.8 + Math.random() * 0.2);
+    p.arm = Math.floor(Math.random() * ARMS) * 2 * Math.PI / ARMS;
+    p.j = (Math.random() - .5) * (Math.random() < .25 ? 2.2 : 0.7);   // band width, some haze between bands
+    p.v = 0.5 + Math.random() * 0.9;
+    p.s = 0.9 + Math.random() * 1.6;
+    return p;
+  };
+  const pos = p => {
+    const a = p.arm + K * Math.log(p.r / EYE) + p.j - t;
+    return [C + p.r * Math.cos(a), C + p.r * Math.sin(a)];
+  };
+  for (let i = 0; i < N; i++) P.push(spawn({}, true));
+  const step = () => {
+    ctx.globalCompositeOperation = 'destination-out';
+    ctx.fillStyle = 'rgba(0,0,0,0.05)'; ctx.fillRect(0, 0, W, W);
+    ctx.globalCompositeOperation = 'source-over';
+    for (const p of P) {
+      const [x0, y0] = pos(p);
+      p.r -= p.v * (0.5 + 30 / p.r);
+      if (p.r < EYE * 1.6) { spawn(p, false); continue; }
+      const f = (p.r - EYE) / (R - EYE);
+      const [x1, y1] = pos(p);
+      ctx.strokeStyle = colorAt(f); ctx.globalAlpha = (0.3 + 0.6 * (1 - f)) * Math.min(1, (1 - f) * 6);
+      ctx.lineWidth = p.s; ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1, y1); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    t += 0.012;   // counter-clockwise rotation (NH)
+  };
+  if (reduce) { for (let i = 0; i < 160; i++) step(); }
+  else {
+    let on = true;
+    new IntersectionObserver(es => { on = es[0].isIntersecting; }).observe(cv);
+    (function loop() { if (on && !document.hidden) step(); requestAnimationFrame(loop); })();
+  }
+})();
+</script>
+</body>
+</html>
